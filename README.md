@@ -1,14 +1,72 @@
-# entrega-final-diplomado-
-To run all the notebooks in this technical test, the following procedures must be followed.
-1. Clone the repository
+# Predicción de depresión en estudiantes universitarios
 
-2. Create a virtual environment within the project folder:
-> python -m venv .venv
+Trabajo final del Diplomado de Análisis de Datos y Machine Learning en Python (Ruta Fundamentos), Facultad de Ciencias Exactas y Naturales, Universidad de Antioquia.
 
-3. Activate the virtual environment that was just created:
-> .venv\Scripts\activate
+**Autor: Juan David Tapia**
 
-4. Install all the dependencies/libraries required for this project:
-> pip install -r requirements.txt
+## Qué y por qué
 
-Once that these requirements are met, you can safely run the notebooks.
+La depresión en estudiantes universitarios afecta su rendimiento académico, su permanencia en la universidad y su bienestar. Identificar a tiempo a los estudiantes en riesgo permitiría a las unidades de bienestar universitario priorizar acompañamiento.
+
+**Pregunta:** ¿es posible predecir si un estudiante universitario presenta depresión a partir de variables sociodemográficas, académicas, de entorno social y socioeconómicas?
+
+**Hipótesis:** un modelo de Machine Learning entrenado con estas variables identifica a los estudiantes con depresión mejor que una línea base que siempre predice la clase mayoritaria, medido con F1 y recall de la clase "depresión" en el conjunto de prueba.
+
+## Datos
+
+- **Fuente:** *Student Depression Dataset*, Kaggle. https://www.kaggle.com/datasets/mkhoirulmustaqim/student-depression-detection-dataset (28.11.2026)
+- **Contenido:** encuesta a 4.464 estudiantes universitarios de Bangladés, con 12 variables y la variable objetivo `Depression` (26,9% "Yes").
+- El archivo original está en `datalake/raw/` y **no se modifica**. Toda la limpieza y transformación se hace en código (`src/datos.py`).
+
+### Adaptación al contexto colombiano
+
+| Variable original | Transformación |
+|---|---|
+| `Home_division` (8 divisiones de Bangladés) | `Socioeconomic_risk`: nivel de riesgo socioeconómico de 0 (bajo) a 3 (alto), según desarrollo económico e incidencia de pobreza de cada división |
+| `CGPA` (escala 0–4) | Escala colombiana 0–5 (conversión lineal ×5/4) |
+
+## Estructura del repositorio
+
+```
+├── README.md
+├── requirements.txt          librerías y versiones
+├── datalake/
+│   ├── raw/                  datos originales (no se editan)
+│   └── processed/            train.csv, val.csv, test.csv
+├── src/
+│   ├── datos.py              cargar, transformar y dividir los datos
+│   └── modelo.py             preprocesador, pipeline y métricas
+├── notebooks/
+│   ├── 01_eda.ipynb          pregunta, hipótesis y análisis exploratorio
+│   ├── 02_preparation.ipynb  transformaciones y división de los datos
+│   ├── 03_training.ipynb     línea base, modelos e hiperparámetros
+│   └── 04_evaluation.ipynb   evaluación en prueba y predicción de ejemplo
+├── models/                   modelo final (.joblib)
+└── reports/
+    ├── figures/              figuras generadas por los notebooks
+    ├── eda-report.html       reporte automático (ydata-profiling)
+    └── articulo.pdf          artículo final
+```
+
+## Cómo ejecutarlo
+
+Requiere Python 3.12.
+
+1. Clonar el repositorio y entrar a la carpeta:
+   ```
+   git clone <url-del-repositorio>
+   cd entrega-final-diplomado-
+   ```
+2. Crear y activar un entorno virtual:
+   ```
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows
+   source .venv/bin/activate       # Linux / macOS
+   ```
+3. Instalar las dependencias:
+   ```
+   pip install -r requirements.txt
+   ```
+4. Ejecutar los notebooks **en orden** (01 → 04), desde la carpeta `notebooks/` y con el kernel del entorno `.venv`. Cada notebook usa los archivos que genera el anterior.
+
+Todos los procesos aleatorios usan una semilla fija (`SEMILLA = 42` en `src/datos.py`), así que los resultados son reproducibles.

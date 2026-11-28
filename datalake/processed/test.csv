@@ -1,0 +1,671 @@
+Gender,Age,Family_background,Relationship_status,Marital_status,Living_style,Current_semester,CGPA,friend_circle,Health_condition,Cost_without_study,Socioeconomic_risk,Depression
+Male,24,Middle class,Complicated,Separated,Family,11,4.6,No,Good,11047,3,0
+Male,21,Lower Middle class,Single,Unmarried,Family,5,4.7,Yes,Normal,8500,1,0
+Female,25,Lower Middle class,Complicated,Unmarried,Family,8,4.0,No,Critical,9000,3,1
+Male,18,Rich class,In a Relationship,Unmarried,Bachelor,5,4.4,No,Normal,26589,1,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.1,Yes,Good,9000,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.6,Yes,Normal,3750,0,0
+Female,19,Lower Middle class,Single,Unmarried,Bachelor,3,5.0,Yes,Critical,3500,3,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,4.4,Yes,Normal,9500,0,0
+Female,20,Rich class,In a Relationship,Married,Family,9,4.5,Yes,Critical,29658,1,1
+Male,21,Middle class,Complicated,Unmarried,Family,3,4.6,Yes,Good,17556,1,0
+Female,23,Middle class,Single,Unmarried,Family,3,4.1,No,Abnormal,6000,3,1
+Female,22,Middle class,In a Relationship,Separated,Family,7,4.8,No,Good,18844,0,0
+Female,26,Middle class,In a Relationship,Unmarried,Family,5,3.8,No,Abnormal,11991,1,0
+Male,17,Middle class,Single,Unmarried,Family,2,3.5,Yes,Abnormal,15000,3,1
+Male,23,Middle class,Single,Unmarried,Bachelor,6,4.1,Yes,Good,6400,1,0
+Male,23,Middle class,Single,Unmarried,Bachelor,10,3.8,Yes,Normal,7200,1,0
+Female,23,Middle class,Single,Unmarried,Family,7,4.4,Yes,Good,5500,0,0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,5,4.9,No,Normal,2480,3,0
+Female,23,Rich class,Single,Unmarried,Bachelor,5,3.6,Yes,Normal,26814,2,1
+Male,25,Middle class,Single,Unmarried,Bachelor,11,4.7,Yes,Good,13674,3,0
+Female,25,Middle class,In a Relationship,Married,Family,7,4.8,Yes,Normal,3300,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.4,Yes,Normal,2900,0,0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,4.6,Yes,Abnormal,11267,1,1
+Male,20,Middle class,Single,Unmarried,Bachelor,9,4.9,Yes,Abnormal,12000,3,1
+Female,22,Middle class,In a Relationship,Separated,Bachelor,1,4.8,Yes,Critical,19062,3,1
+Male,25,Middle class,In a Relationship,Married,Family,5,4.6,Yes,Abnormal,18855,0,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,11,4.2,Yes,Good,3950,3,0
+Female,22,Middle class,In a Relationship,Unmarried,Family,6,4.3,No,Abnormal,18224,1,0
+Male,21,Middle class,Single,Unmarried,Bachelor,7,4.5,Yes,Normal,10698,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,5,4.6,Yes,Critical,17000,0,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,4.8,Yes,Good,4500,0,0
+Male,26,Rich class,Single,Married,Bachelor,6,4.3,No,Normal,26797,3,0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,5,4.4,Yes,Abnormal,17141,1,0
+Female,22,Middle class,Complicated,Unmarried,Family,7,4.7,No,Normal,13000,1,0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,6,5.0,Yes,Good,7859,0,0
+Female,22,Middle class,In a Relationship,Married,Bachelor,4,3.8,Yes,Good,4200,2,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,11,4.5,Yes,Normal,6018,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,10,3.2,Yes,Good,4500,3,0
+Female,28,Middle class,Single,Married,Family,12,4.6,Yes,Critical,19000,3,1
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,5,4.4,No,Normal,6000,1,0
+Female,23,Middle class,Single,Unmarried,Family,7,4.8,Yes,Normal,5600,1,0
+Male,23,Middle class,Single,Unmarried,Bachelor,3,3.5,Yes,Good,13400,1,0
+Male,27,Middle class,Single,Unmarried,Bachelor,8,4.8,Yes,Normal,11500,2,0
+Female,23,Middle class,Single,Unmarried,Family,5,4.4,No,Abnormal,3400,3,1
+Female,23,Lower Middle class,Single,Unmarried,Family,3,3.5,Yes,Normal,9003,0,0
+Female,23,Middle class,Single,Unmarried,Family,8,4.7,Yes,Good,4900,0,0
+Female,21,Middle class,Single,Unmarried,Bachelor,2,4.6,Yes,Good,7900,1,0
+Female,23,Middle class,Single,Unmarried,Family,8,4.4,No,Normal,4500,0,0
+Male,17,Lower Middle class,In a Relationship,Unmarried,Bachelor,2,4.4,No,Good,6474,0,0
+Female,23,Middle class,Single,Unmarried,Family,4,4.2,Yes,Normal,5900,0,0
+Male,21,Middle class,Single,Unmarried,Bachelor,2,3.8,No,Normal,7000,3,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,6,4.9,Yes,Good,7683,1,0
+Female,25,Middle class,Single,Unmarried,Family,6,3.6,Yes,Normal,6013,0,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,8,3.7,Yes,Good,7160,3,0
+Male,18,Rich class,Single,Unmarried,Family,2,4.9,Yes,Abnormal,21000,2,0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,2,4.2,Yes,Critical,8056,2,1
+Female,25,Middle class,In a Relationship,Married,Family,8,5.0,Yes,Normal,4100,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,3,4.5,Yes,Normal,7900,1,0
+Female,23,Middle class,Single,Unmarried,Family,6,3.6,Yes,Abnormal,8300,3,1
+Female,25,Middle class,In a Relationship,Married,Family,10,4.7,Yes,Normal,8100,0,0
+Female,23,Middle class,Single,Unmarried,Family,8,4.0,Yes,Normal,4200,3,0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,7,3.4,No,Normal,6669,2,0
+Male,21,Middle class,Single,Unmarried,Bachelor,3,4.5,No,Normal,13448,1,0
+Female,20,Rich class,Single,Married,Bachelor,4,4.7,No,Abnormal,28396,3,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,4,4.1,Yes,Normal,4400,3,0
+Female,23,Middle class,Single,Unmarried,Family,4,3.7,Yes,Good,4000,0,0
+Female,23,Middle class,Single,Unmarried,Family,7,3.9,Yes,Normal,8600,0,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,2,4.5,Yes,Good,7574,1,0
+Female,24,Rich class,In a Relationship,Married,Family,9,4.8,Yes,Good,24206,0,0
+Male,23,Middle class,In a Relationship,Unmarried,Family,5,4.4,Yes,Normal,11895,1,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,4.2,Yes,Normal,2150,0,0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,4,4.4,Yes,Critical,15005,3,1
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.0,No,Normal,6000,0,0
+Male,25,Rich class,Single,Unmarried,Family,8,4.6,Yes,Normal,20000,3,0
+Male,20,Lower Middle class,Single,Married,Bachelor,6,3.8,No,Good,9600,0,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,8,4.2,Yes,Normal,4150,3,0
+Female,25,Middle class,In a Relationship,Married,Family,11,4.2,Yes,Normal,3460,0,0
+Female,23,Lower Middle class,Single,Unmarried,Family,11,4.9,Yes,Good,5300,3,0
+Female,25,Middle class,In a Relationship,Unmarried,Family,5,3.2,Yes,Abnormal,18956,1,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,7,4.6,Yes,Normal,10638,3,0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,4.8,Yes,Normal,18523,0,0
+Female,24,Lower Middle class,Single,Unmarried,Family,9,3.4,No,Normal,5300,0,1
+Male,21,Middle class,In a Relationship,Unmarried,Bachelor,4,3.8,Yes,Good,12865,1,0
+Female,22,Middle class,Single,Separated,Bachelor,7,5.0,Yes,Normal,6700,3,0
+Female,20,Middle class,In a Relationship,Unmarried,Family,4,4.1,No,Critical,13993,0,1
+Female,23,Middle class,Single,Unmarried,Family,9,4.1,No,Good,5900,3,0
+Male,18,Lower Middle class,Complicated,Unmarried,Bachelor,4,4.4,Yes,Abnormal,9866,0,0
+Female,24,Middle class,Single,Unmarried,Bachelor,11,4.4,Yes,Normal,12000,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.5,Yes,Normal,9856,1,0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.9,Yes,Normal,10383,1,0
+Male,22,Lower Middle class,Single,Unmarried,Family,4,4.2,Yes,Normal,517,0,0
+Female,23,Middle class,Single,Unmarried,Family,4,4.8,No,Good,5500,0,0
+Male,21,Middle class,Single,Unmarried,Bachelor,3,4.5,Yes,Good,12000,0,0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,5,4.9,Yes,Normal,4700,2,0
+Male,28,Middle class,Single,Married,Bachelor,8,3.8,Yes,Good,16053,0,0
+Female,23,Middle class,Single,Unmarried,Family,8,4.8,No,Normal,6700,0,0
+Female,21,Middle class,Single,Separated,Family,9,3.5,No,Critical,13578,0,1
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,11,4.1,Yes,Good,3650,3,0
+Male,20,Middle class,Single,Unmarried,Bachelor,9,4.3,Yes,Critical,19826,1,1
+Female,21,Middle class,Single,Unmarried,Family,2,4.7,Yes,Good,18772,3,0
+Female,24,Middle class,Single,Separated,Bachelor,7,4.7,No,Normal,15994,2,0
+Female,19,Rich class,In a Relationship,Unmarried,Family,5,3.1,Yes,Good,26279,0,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,2,4.2,Yes,Good,3850,3,0
+Female,22,Rich class,Single,Unmarried,Family,5,3.6,Yes,Abnormal,27988,1,1
+Male,20,Lower Middle class,Single,Unmarried,Family,4,3.8,Yes,Good,8479,0,0
+Male,24,Middle class,In a Relationship,Unmarried,Family,4,4.1,Yes,Good,14348,1,0
+Female,23,Middle class,Single,Unmarried,Family,4,3.4,No,Critical,6600,3,1
+Male,21,Middle class,In a Relationship,Married,Bachelor,5,3.9,No,Normal,12944,0,0
+Female,21,Lower Middle class,In a Relationship,Unmarried,Bachelor,4,4.7,No,Abnormal,6837,3,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.9,Yes,Critical,6567,2,1
+Female,23,Lower Middle class,Complicated,Separated,Bachelor,7,4.8,No,Normal,6500,0,0
+Female,25,Middle class,In a Relationship,Married,Family,7,4.9,Yes,Normal,5800,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,7,4.7,Yes,Abnormal,7500,1,1
+Female,23,Middle class,Single,Unmarried,Family,2,3.3,No,Normal,9400,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.2,Yes,Good,2050,0,0
+Male,22,Middle class,Single,Unmarried,Bachelor,3,5.0,Yes,Good,18064,2,0
+Female,22,Middle class,Single,Unmarried,Bachelor,3,5.0,Yes,Abnormal,12247,1,1
+Male,20,Middle class,Complicated,Unmarried,Family,3,3.9,No,Good,11895,2,0
+Male,21,Middle class,Single,Unmarried,Bachelor,6,4.8,Yes,Critical,15047,3,1
+Female,22,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,4.7,No,Normal,10000,3,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,11,3.5,Yes,Abnormal,7934,3,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,6,4.3,Yes,Good,9797,2,0
+Female,17,Lower Middle class,Complicated,Unmarried,Bachelor,1,4.2,Yes,Good,9621,3,0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,4,4.3,No,Normal,16169,0,0
+Female,25,Middle class,In a Relationship,Married,Family,11,4.3,Yes,Good,9400,0,0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,2,4.4,Yes,Abnormal,16000,3,0
+Female,22,Rich class,Single,Unmarried,Family,5,4.3,No,Abnormal,20000,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.5,Yes,Abnormal,12700,0,1
+Female,23,Middle class,Single,Unmarried,Family,6,3.8,No,Normal,8000,3,1
+Female,23,Middle class,Single,Unmarried,Family,3,4.0,No,Good,9000,0,0
+Male,22,Rich class,Single,Married,Family,4,4.1,No,Normal,23083,3,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,7,4.7,Yes,Abnormal,26134,0,0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.8,Yes,Good,1500,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,4.7,Yes,Good,19826,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.1,Yes,Normal,4400,0,0
+Female,23,Middle class,Single,Unmarried,Family,9,4.6,Yes,Normal,6600,0,0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,5,4.4,Yes,Critical,26723,1,1
+Female,21,Rich class,In a Relationship,Married,Family,5,4.3,Yes,Normal,7700,1,0
+Male,21,Middle class,Single,Unmarried,Bachelor,2,4.9,Yes,Good,14361,3,0
+Female,28,Middle class,In a Relationship,Married,Family,6,4.4,Yes,Abnormal,16705,3,0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,4,3.9,Yes,Good,8965,3,0
+Male,24,Middle class,In a Relationship,Married,Family,8,4.8,Yes,Abnormal,17384,0,0
+Male,25,Rich class,In a Relationship,Separated,Family,7,4.4,Yes,Abnormal,26116,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.1,Yes,Abnormal,8900,0,1
+Female,24,Middle class,In a Relationship,Married,Bachelor,3,3.8,Yes,Good,19591,1,0
+Female,23,Middle class,In a Relationship,Married,Family,5,4.9,No,Abnormal,10670,2,0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,2,4.2,Yes,Good,8710,2,0
+Female,22,Middle class,Single,Married,Bachelor,4,4.3,Yes,Normal,10916,0,0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,6,4.3,No,Normal,9000,0,0
+Female,21,Middle class,Complicated,Unmarried,Bachelor,4,3.2,No,Abnormal,18900,3,1
+Male,26,Rich class,Single,Unmarried,Family,4,3.6,Yes,Normal,8400,0,1
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,4,4.7,Yes,Good,15974,1,0
+Female,23,Middle class,In a Relationship,Unmarried,Family,2,4.7,No,Good,19036,0,0
+Female,20,Middle class,Single,Unmarried,Bachelor,4,4.9,Yes,Normal,16311,3,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,1,3.2,No,Good,20304,2,0
+Female,22,Rich class,Single,Married,Bachelor,3,4.8,Yes,Critical,29027,2,1
+Male,22,Middle class,Single,Unmarried,Bachelor,3,3.5,No,Abnormal,17827,0,1
+Female,23,Middle class,In a Relationship,Married,Bachelor,6,3.6,Yes,Normal,5200,1,0
+Male,25,Lower Middle class,Single,Unmarried,Bachelor,8,4.8,No,Critical,9484,1,1
+Male,20,Middle class,In a Relationship,Unmarried,Bachelor,3,4.0,Yes,Abnormal,11490,2,0
+Male,21,Middle class,In a Relationship,Unmarried,Bachelor,0,4.5,No,Normal,2000,0,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,8,4.8,Yes,Good,6600,3,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,6,4.2,Yes,Abnormal,7878,0,1
+Female,24,Middle class,In a Relationship,Unmarried,Family,5,4.1,No,Critical,7400,3,1
+Male,21,Middle class,Single,Unmarried,Bachelor,5,3.8,Yes,Critical,13457,1,1
+Female,23,Middle class,Single,Unmarried,Family,6,4.8,Yes,Normal,14000,0,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,6,4.1,Yes,Normal,8000,3,0
+Male,22,Middle class,Single,Unmarried,Bachelor,4,4.0,No,Good,17732,0,0
+Female,25,Middle class,In a Relationship,Married,Family,8,4.9,Yes,Good,7000,0,0
+Female,22,Lower Middle class,In a Relationship,Separated,Bachelor,4,5.0,Yes,Good,9000,1,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,7,4.2,Yes,Normal,29658,2,0
+Male,22,Middle class,Single,Separated,Bachelor,8,3.8,Yes,Good,8100,3,0
+Male,22,Middle class,Single,Unmarried,Bachelor,7,4.4,Yes,Normal,12000,0,0
+Female,23,Middle class,Single,Unmarried,Family,6,3.7,Yes,Good,5400,0,0
+Female,25,Middle class,In a Relationship,Married,Family,3,4.3,Yes,Normal,5700,0,0
+Female,25,Middle class,In a Relationship,Married,Family,10,4.8,Yes,Normal,5900,0,0
+Male,25,Rich class,In a Relationship,Unmarried,Family,8,3.1,Yes,Abnormal,28100,0,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,7,4.5,Yes,Normal,5300,3,0
+Female,23,Middle class,Single,Unmarried,Family,9,4.1,No,Abnormal,3400,0,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,4.3,No,Critical,8125,0,1
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,6,4.1,No,Abnormal,21428,0,0
+Female,23,Middle class,Single,Unmarried,Family,8,3.6,Yes,Good,5300,2,0
+Male,21,Middle class,In a Relationship,Married,Family,4,4.1,Yes,Normal,17841,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,4.1,Yes,Normal,12500,2,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,5.0,No,Good,108,3,0
+Female,23,Middle class,Single,Unmarried,Family,2,3.9,Yes,Abnormal,4200,0,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.9,Yes,Critical,7984,2,1
+Female,20,Lower Middle class,In a Relationship,Unmarried,Family,5,4.7,No,Normal,6500,0,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,3,4.6,Yes,Normal,5500,1,0
+Female,21,Rich class,In a Relationship,Married,Bachelor,8,4.4,No,Normal,26589,1,0
+Female,25,Middle class,In a Relationship,Married,Family,2,3.0,Yes,Normal,6594,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.6,Yes,Good,3600,0,0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.3,No,Normal,5000,2,0
+Female,23,Middle class,Single,Unmarried,Family,5,4.3,No,Critical,15471,3,1
+Male,22,Middle class,Single,Married,Family,3,4.6,Yes,Normal,9000,1,0
+Female,23,Middle class,Single,Unmarried,Family,9,4.0,No,Normal,6300,0,1
+Female,23,Middle class,Single,Unmarried,Bachelor,7,4.4,No,Normal,19549,2,1
+Female,21,Rich class,Single,Unmarried,Family,2,4.0,No,Good,25000,3,0
+Female,23,Rich class,Single,Unmarried,Family,8,4.6,No,Critical,21908,3,1
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,4.6,Yes,Critical,7100,3,1
+Female,22,Middle class,Single,Unmarried,Family,4,4.6,Yes,Critical,13442,1,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,1,4.5,Yes,Good,8032,2,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,4.5,Yes,Normal,4927,2,0
+Female,23,Lower Middle class,In a Relationship,Married,Family,9,4.7,Yes,Critical,8500,0,1
+Female,23,Middle class,Single,Unmarried,Family,2,4.4,Yes,Abnormal,5500,0,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,4.3,Yes,Abnormal,7500,0,1
+Female,25,Middle class,Single,Unmarried,Family,5,2.9,No,Abnormal,12700,0,1
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,5,4.0,No,Normal,15213,0,0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,5,4.9,No,Good,19425,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,3,3.6,Yes,Normal,16000,1,0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,8,4.5,Yes,Normal,19036,0,0
+Male,26,Middle class,Single,Unmarried,Family,12,4.4,Yes,Normal,20000,0,0
+Female,20,Rich class,Single,Unmarried,Family,4,4.0,Yes,Normal,29000,3,0
+Female,23,Middle class,Single,Unmarried,Family,3,4.2,Yes,Good,8300,0,0
+Female,23,Middle class,Single,Unmarried,Family,3,3.9,Yes,Normal,7400,0,0
+Female,24,Middle class,Single,Unmarried,Family,6,4.4,Yes,Good,7275,0,0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,5,4.6,Yes,Abnormal,14958,1,0
+Male,18,Middle class,Single,Unmarried,Bachelor,3,3.1,No,Critical,15000,1,1
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.7,Yes,Good,6000,1,0
+Male,25,Middle class,Single,Married,Family,3,4.6,Yes,Normal,4256,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.9,Yes,Normal,4200,1,0
+Female,23,Middle class,Single,Unmarried,Family,9,3.9,No,Normal,7700,0,1
+Female,23,Rich class,In a Relationship,Unmarried,Family,2,4.3,Yes,Good,25896,1,0
+Female,20,Middle class,Single,Unmarried,Bachelor,9,4.7,Yes,Normal,15746,1,0
+Male,28,Middle class,Single,Unmarried,Family,7,3.6,Yes,Abnormal,14540,1,1
+Female,25,Middle class,Single,Unmarried,Family,4,3.6,Yes,Good,7290,0,0
+Female,23,Middle class,Single,Unmarried,Family,5,3.3,No,Normal,8600,3,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,4.4,Yes,Normal,18000,1,0
+Female,23,Middle class,Single,Unmarried,Family,8,3.4,Yes,Normal,5800,0,0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,4,4.8,Yes,Good,9856,0,0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,8,4.8,No,Critical,15212,3,1
+Male,25,Lower Middle class,In a Relationship,Married,Bachelor,7,3.8,Yes,Abnormal,3934,0,0
+Female,27,Lower Middle class,Single,Married,Family,7,4.4,No,Abnormal,1681,3,0
+Female,24,Lower Middle class,In a Relationship,Unmarried,Family,6,3.0,Yes,Abnormal,8000,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,5,3.5,No,Normal,18000,1,0
+Male,21,Middle class,Single,Unmarried,Bachelor,8,4.3,Yes,Normal,19576,1,0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,5,4.1,Yes,Normal,15862,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,3,3.4,Yes,Good,11005,0,0
+Female,25,Rich class,Single,Unmarried,Bachelor,6,3.8,Yes,Critical,21406,2,1
+Female,21,Lower Middle class,Single,Unmarried,Family,8,4.7,Yes,Good,6558,1,0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.9,No,Critical,3000,3,1
+Female,26,Middle class,In a Relationship,Married,Family,8,4.5,Yes,Critical,13465,1,1
+Female,21,Middle class,Single,Unmarried,Bachelor,2,4.9,No,Abnormal,13677,2,1
+Female,22,Rich class,In a Relationship,Unmarried,Family,7,4.8,Yes,Good,7556,1,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,11,4.1,Yes,Normal,3800,3,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,3.8,Yes,Normal,5800,1,0
+Female,22,Middle class,Single,Unmarried,Family,3,3.8,No,Normal,12000,2,0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,7,4.5,Yes,Good,9878,1,0
+Male,24,Middle class,Single,Unmarried,Bachelor,4,4.1,Yes,Critical,15289,2,1
+Male,21,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,4.8,Yes,Good,8000,0,0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,6,5.0,Yes,Normal,8300,3,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,4,4.4,Yes,Normal,4650,3,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.9,Yes,Good,10000,0,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,4.8,Yes,Abnormal,6939,1,1
+Female,25,Middle class,Single,Unmarried,Family,8,4.1,Yes,Critical,6700,0,1
+Female,23,Middle class,Single,Unmarried,Family,5,3.5,No,Abnormal,3400,1,1
+Female,27,Middle class,Single,Unmarried,Bachelor,4,4.7,Yes,Normal,19787,2,0
+Male,27,Lower Middle class,Complicated,Unmarried,Family,10,4.1,Yes,Good,3422,2,0
+Female,23,Middle class,Single,Unmarried,Family,4,4.4,Yes,Good,7000,0,0
+Female,24,Middle class,In a Relationship,Unmarried,Family,4,4.2,No,Abnormal,10367,1,0
+Female,25,Middle class,Single,Unmarried,Family,4,4.7,Yes,Abnormal,9200,0,1
+Female,28,Lower Middle class,In a Relationship,Unmarried,Bachelor,7,4.5,No,Critical,9531,0,1
+Male,21,Middle class,Single,Unmarried,Bachelor,7,4.9,Yes,Normal,16886,0,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,6,4.6,Yes,Abnormal,8600,3,1
+Male,26,Middle class,In a Relationship,Unmarried,Bachelor,5,5.0,Yes,Abnormal,18126,0,0
+Male,24,Rich class,Single,Unmarried,Bachelor,5,4.3,No,Abnormal,28761,1,0
+Female,21,Middle class,In a Relationship,Married,Family,5,3.4,No,Critical,17502,3,1
+Female,25,Middle class,In a Relationship,Married,Family,2,3.9,Yes,Normal,3000,0,0
+Female,23,Middle class,Single,Unmarried,Family,4,4.2,Yes,Normal,8400,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.2,Yes,Abnormal,8400,0,1
+Female,26,Middle class,Single,Unmarried,Bachelor,9,4.1,Yes,Normal,19000,3,0
+Female,22,Rich class,Single,Unmarried,Bachelor,9,4.2,Yes,Abnormal,27037,3,0
+Female,20,Rich class,Single,Unmarried,Bachelor,2,3.6,Yes,Critical,27740,2,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,4.3,Yes,Good,2750,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.8,Yes,Normal,7200,1,0
+Female,26,Rich class,Single,Unmarried,Bachelor,4,4.7,Yes,Normal,30866,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.8,Yes,Good,9800,1,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,8,4.7,Yes,Good,7405,1,0
+Male,21,Middle class,Single,Unmarried,Family,3,3.9,Yes,Critical,15500,1,1
+Male,26,Lower Middle class,Single,Unmarried,Bachelor,10,3.8,No,Normal,5141,1,1
+Male,21,Middle class,Complicated,Unmarried,Family,4,4.4,Yes,Abnormal,13755,1,0
+Female,20,Rich class,In a Relationship,Married,Bachelor,3,4.5,Yes,Normal,29166,2,0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,4,4.3,No,Abnormal,9194,3,0
+Female,25,Rich class,Complicated,Separated,Family,4,4.7,No,Abnormal,28858,1,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,4.2,Yes,Normal,11700,0,0
+Male,21,Middle class,Single,Married,Family,7,4.6,Yes,Normal,18603,2,0
+Female,25,Middle class,In a Relationship,Married,Family,10,4.3,Yes,Good,9400,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,4.1,Yes,Normal,7400,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,8,4.7,Yes,Abnormal,2830,1,1
+Male,25,Middle class,Single,Unmarried,Family,3,4.5,No,Normal,13000,1,0
+Female,25,Middle class,In a Relationship,Unmarried,Bachelor,6,4.0,Yes,Critical,12900,1,1
+Female,24,Lower Middle class,Single,Unmarried,Family,3,4.1,Yes,Abnormal,5590,3,1
+Male,27,Middle class,Single,Unmarried,Bachelor,0,4.3,Yes,Abnormal,7800,0,1
+Male,28,Lower Middle class,Single,Separated,Bachelor,2,3.9,Yes,Critical,1758,2,1
+Male,24,Rich class,Single,Separated,Family,10,3.5,Yes,Good,23097,0,0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.9,Yes,Good,1500,0,0
+Female,23,Middle class,Single,Unmarried,Family,2,4.2,No,Good,8200,1,0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.9,Yes,Normal,6100,1,0
+Female,25,Middle class,In a Relationship,Married,Family,11,4.4,Yes,Good,5400,0,0
+Male,25,Middle class,Single,Unmarried,Bachelor,9,3.5,No,Good,9100,3,0
+Female,26,Rich class,In a Relationship,Married,Family,6,4.6,Yes,Normal,12113,0,0
+Female,23,Middle class,Single,Unmarried,Family,2,4.8,Yes,Normal,4300,0,0
+Female,23,Middle class,Single,Unmarried,Family,4,4.7,Yes,Normal,9000,0,0
+Female,23,Middle class,In a Relationship,Unmarried,Family,4,4.6,Yes,Critical,15570,3,1
+Female,18,Middle class,In a Relationship,Unmarried,Family,4,3.3,Yes,Critical,15000,3,1
+Female,23,Middle class,Single,Unmarried,Family,3,4.4,Yes,Abnormal,6200,0,1
+Female,22,Rich class,In a Relationship,Unmarried,Family,6,3.3,Yes,Abnormal,6788,1,0
+Female,28,Middle class,In a Relationship,Separated,Family,9,4.6,No,Good,19476,0,0
+Female,23,Middle class,Single,Unmarried,Family,8,4.6,No,Normal,4900,0,0
+Female,23,Middle class,Single,Unmarried,Family,3,4.6,No,Normal,4300,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,2,4.7,No,Critical,13222,1,1
+Male,21,Middle class,In a Relationship,Unmarried,Family,9,4.2,Yes,Good,18436,2,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.4,Yes,Critical,7300,0,1
+Male,25,Middle class,Single,Unmarried,Bachelor,6,4.6,Yes,Critical,12037,1,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,4.5,Yes,Normal,6598,3,0
+Male,23,Middle class,Complicated,Married,Bachelor,2,4.3,No,Normal,18027,0,0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.7,Yes,Critical,4155,2,1
+Female,25,Middle class,In a Relationship,Married,Family,6,4.5,Yes,Normal,8200,0,0
+Male,20,Middle class,Single,Unmarried,Family,4,4.3,Yes,Abnormal,14974,3,1
+Male,21,Middle class,Single,Unmarried,Family,2,4.4,Yes,Critical,10311,0,1
+Female,23,Middle class,Single,Unmarried,Family,9,4.5,Yes,Abnormal,7500,0,1
+Female,24,Lower Middle class,Single,Unmarried,Family,8,4.1,No,Critical,2500,1,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,3,3.9,Yes,Normal,2500,1,0
+Female,17,Lower Middle class,In a Relationship,Unmarried,Family,4,5.0,Yes,Good,9033,1,0
+Male,23,Middle class,Single,Unmarried,Bachelor,2,3.6,Yes,Critical,9100,1,1
+Female,22,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,5.0,Yes,Normal,10000,3,0
+Female,23,Middle class,Single,Unmarried,Family,2,4.0,No,Good,8000,0,0
+Female,24,Middle class,Single,Unmarried,Bachelor,8,4.6,No,Normal,10000,3,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.6,Yes,Normal,5600,0,0
+Male,18,Middle class,In a Relationship,Unmarried,Bachelor,5,4.3,Yes,Normal,17982,3,0
+Male,21,Middle class,Single,Unmarried,Family,8,4.2,No,Good,11895,1,0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,7,4.3,Yes,Normal,14625,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,4.0,Yes,Normal,8600,3,0
+Male,23,Lower Middle class,Single,Unmarried,Family,6,4.1,Yes,Good,8000,3,0
+Female,23,Middle class,In a Relationship,Unmarried,Family,7,4.5,No,Critical,4600,2,1
+Male,21,Rich class,Single,Married,Bachelor,5,4.1,No,Normal,20505,2,0
+Female,24,Rich class,Single,Married,Bachelor,9,4.3,No,Normal,25896,0,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,9,4.6,Yes,Abnormal,8500,1,1
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.8,Yes,Abnormal,7000,3,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,8,3.9,Yes,Good,5896,1,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,4,4.0,Yes,Normal,17982,3,0
+Female,23,Middle class,Single,Unmarried,Family,3,3.2,Yes,Abnormal,5200,0,1
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,5,2.8,Yes,Abnormal,8600,3,1
+Female,26,Middle class,In a Relationship,Unmarried,Bachelor,6,4.4,Yes,Abnormal,15161,1,0
+Female,21,Lower Middle class,Complicated,Separated,Bachelor,3,4.8,Yes,Good,7215,3,0
+Female,25,Middle class,In a Relationship,Married,Family,8,4.5,Yes,Normal,4500,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.1,Yes,Normal,5600,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.9,Yes,Normal,13100,0,0
+Female,24,Rich class,Single,Unmarried,Bachelor,5,4.3,Yes,Abnormal,23609,0,0
+Female,18,Lower Middle class,Single,Married,Family,7,4.8,Yes,Abnormal,8463,0,0
+Female,23,Lower Middle class,Single,Unmarried,Family,6,4.9,No,Normal,3400,0,0
+Female,27,Rich class,In a Relationship,Unmarried,Bachelor,7,4.2,Yes,Good,10000,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.9,Yes,Normal,5600,3,0
+Male,26,Middle class,Single,Unmarried,Bachelor,6,4.4,No,Good,12900,0,0
+Male,24,Middle class,Single,Unmarried,Bachelor,4,3.8,Yes,Normal,14466,1,0
+Male,22,Lower Middle class,Single,Separated,Family,7,3.2,No,Normal,5102,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,5,5.0,Yes,Good,4600,3,0
+Male,21,Middle class,Single,Unmarried,Bachelor,0,4.9,Yes,Abnormal,12500,3,1
+Female,22,Middle class,In a Relationship,Unmarried,Family,5,3.8,Yes,Normal,15213,2,0
+Female,25,Rich class,Complicated,Unmarried,Bachelor,10,3.7,Yes,Normal,4900,3,0
+Male,20,Lower Middle class,Single,Unmarried,Family,5,4.4,No,Normal,9500,3,0
+Male,25,Lower Middle class,Single,Unmarried,Bachelor,8,4.4,No,Abnormal,5600,0,1
+Female,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,4.5,Yes,Normal,3000,3,0
+Female,23,Middle class,Single,Unmarried,Family,7,4.1,Yes,Good,8400,0,0
+Male,24,Middle class,Single,Married,Bachelor,5,3.7,No,Critical,17050,2,1
+Female,23,Middle class,In a Relationship,Unmarried,Family,6,4.3,No,Normal,17982,0,0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,6,4.4,Yes,Normal,7100,3,0
+Female,22,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,4.7,Yes,Normal,5800,1,0
+Male,22,Middle class,Complicated,Married,Family,4,4.4,Yes,Normal,11000,3,0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,1,4.1,Yes,Normal,7262,2,0
+Female,22,Middle class,Single,Separated,Bachelor,5,4.2,No,Normal,19511,1,0
+Male,25,Lower Middle class,In a Relationship,Unmarried,Bachelor,6,4.4,Yes,Good,7807,2,0
+Female,24,Lower Middle class,Single,Unmarried,Family,9,3.5,No,Good,5500,0,0
+Female,23,Rich class,Single,Unmarried,Family,8,3.3,Yes,Normal,5000,3,1
+Male,22,Middle class,Complicated,Married,Bachelor,3,4.4,Yes,Normal,10747,1,0
+Female,22,Middle class,In a Relationship,Unmarried,Family,4,3.8,Yes,Abnormal,14806,2,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,4.1,Yes,Good,1800,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.8,Yes,Good,2900,0,0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,4,4.1,Yes,Good,26589,1,0
+Female,25,Middle class,Single,Unmarried,Family,9,4.6,Yes,Critical,13200,1,1
+Male,25,Middle class,Single,Unmarried,Bachelor,8,3.6,No,Good,7500,0,0
+Female,26,Middle class,Single,Unmarried,Family,7,4.7,Yes,Critical,18707,0,1
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.3,Yes,Good,13800,1,0
+Female,26,Lower Middle class,Complicated,Separated,Family,8,3.9,Yes,Normal,20000,2,0
+Male,21,Lower Middle class,Single,Unmarried,Family,4,4.3,No,Good,3410,1,0
+Male,26,Middle class,Complicated,Unmarried,Family,8,4.4,No,Critical,12139,1,1
+Male,23,Middle class,Single,Unmarried,Bachelor,10,3.9,Yes,Normal,4200,1,0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,4.8,No,Good,6950,3,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,6,3.1,Yes,Critical,7800,3,1
+Female,25,Rich class,In a Relationship,Married,Family,6,3.6,Yes,Critical,21378,0,1
+Female,24,Rich class,Single,Unmarried,Family,4,4.2,No,Normal,21349,3,0
+Male,25,Middle class,Single,Unmarried,Bachelor,2,3.7,No,Normal,4400,2,0
+Male,21,Lower Middle class,Single,Unmarried,Family,5,4.8,Yes,Critical,9500,0,1
+Male,23,Middle class,Single,Unmarried,Family,8,4.1,Yes,Critical,16733,0,1
+Female,24,Middle class,Single,Unmarried,Family,8,3.3,Yes,Normal,10971,3,0
+Female,25,Middle class,In a Relationship,Married,Family,7,4.5,Yes,Normal,8000,0,0
+Male,22,Middle class,Single,Unmarried,Bachelor,6,4.2,Yes,Abnormal,12666,2,1
+Male,21,Middle class,Single,Unmarried,Bachelor,9,4.7,Yes,Normal,16053,0,0
+Female,23,Middle class,Complicated,Married,Family,5,3.8,Yes,Normal,14338,3,0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,5.0,Yes,Good,16142,1,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,9,4.3,No,Critical,14053,3,1
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,7,4.7,No,Normal,19148,3,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,6,4.6,Yes,Normal,7010,1,0
+Female,23,Middle class,Single,Unmarried,Family,3,3.2,No,Abnormal,6800,3,1
+Male,25,Middle class,Single,Married,Family,5,5.0,No,Critical,15770,1,1
+Male,22,Lower Middle class,In a Relationship,Unmarried,Family,7,4.4,Yes,Normal,6500,0,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,4.0,Yes,Normal,4746,2,0
+Female,23,Middle class,In a Relationship,Married,Family,5,4.1,Yes,Critical,16116,3,1
+Male,23,Middle class,Single,Unmarried,Bachelor,3,4.7,Yes,Good,8700,1,0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,7,4.0,Yes,Normal,19309,3,0
+Female,27,Lower Middle class,Complicated,Married,Family,8,4.4,Yes,Good,4680,2,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.0,Yes,Good,9900,0,0
+Female,23,Middle class,Single,Unmarried,Family,8,3.6,Yes,Abnormal,8800,0,1
+Female,22,Rich class,In a Relationship,Unmarried,Bachelor,3,4.9,Yes,Good,23633,3,0
+Male,22,Middle class,Complicated,Unmarried,Family,2,4.4,Yes,Good,12199,1,0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,4.0,Yes,Abnormal,8300,1,1
+Female,22,Middle class,Complicated,Unmarried,Family,3,4.0,Yes,Critical,12000,0,1
+Female,22,Rich class,In a Relationship,Unmarried,Family,9,4.8,Yes,Normal,7609,1,0
+Male,26,Rich class,Single,Unmarried,Family,8,4.6,Yes,Normal,22596,3,0
+Female,25,Middle class,In a Relationship,Married,Family,11,3.8,Yes,Normal,1000,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.1,Yes,Critical,9600,0,1
+Male,22,Lower Middle class,Single,Unmarried,Family,4,4.0,Yes,Normal,5982,0,0
+Female,20,Rich class,Single,Unmarried,Bachelor,2,2.9,Yes,Good,22597,0,0
+Female,24,Lower Middle class,Single,Unmarried,Family,3,3.2,Yes,Critical,8600,1,1
+Female,24,Lower Middle class,Single,Unmarried,Family,4,3.6,Yes,Critical,5300,3,1
+Male,25,Middle class,Single,Unmarried,Bachelor,8,4.7,No,Normal,6400,3,0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,7,4.7,No,Good,10000,2,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.5,Yes,Normal,3500,0,0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.6,Yes,Abnormal,1946,2,1
+Female,23,Middle class,Single,Married,Family,9,4.1,No,Critical,13312,3,1
+Female,23,Rich class,Single,Married,Bachelor,4,4.7,Yes,Good,24879,1,0
+Male,26,Middle class,In a Relationship,Unmarried,Family,5,4.3,No,Normal,17889,3,0
+Female,24,Rich class,Single,Unmarried,Bachelor,9,4.4,Yes,Normal,22387,2,0
+Female,23,Middle class,In a Relationship,Unmarried,Family,6,4.3,Yes,Normal,13000,1,0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,6,4.6,No,Critical,11813,0,1
+Female,23,Lower Middle class,In a Relationship,Married,Family,7,4.7,Yes,Good,4366,1,0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,5,4.9,Yes,Critical,11501,2,1
+Male,21,Middle class,Single,Unmarried,Bachelor,5,4.3,No,Abnormal,11229,0,1
+Female,20,Rich class,Single,Unmarried,Bachelor,3,4.7,No,Critical,24868,3,1
+Male,24,Middle class,Complicated,Unmarried,Bachelor,8,4.7,Yes,Normal,12289,1,0
+Male,20,Middle class,Single,Married,Bachelor,1,3.8,No,Abnormal,11982,3,0
+Male,25,Middle class,Single,Married,Bachelor,5,4.7,No,Good,17769,2,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,4.6,Yes,Good,8000,3,0
+Female,21,Rich class,In a Relationship,Unmarried,Family,4,3.9,No,Normal,23292,0,0
+Female,23,Rich class,In a Relationship,Married,Family,8,4.4,Yes,Normal,27134,0,0
+Male,26,Rich class,Single,Married,Bachelor,4,3.8,Yes,Normal,27081,1,0
+Female,24,Middle class,In a Relationship,Married,Family,4,4.5,Yes,Normal,11280,0,0
+Male,25,Middle class,Single,Unmarried,Bachelor,5,4.5,No,Critical,4500,1,1
+Female,25,Middle class,In a Relationship,Married,Family,5,4.6,Yes,Good,9400,0,0
+Female,20,Middle class,Single,Unmarried,Bachelor,8,4.6,Yes,Abnormal,18981,0,1
+Female,21,Lower Middle class,In a Relationship,Unmarried,Family,5,4.9,No,Good,2300,3,0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,7,4.5,Yes,Critical,2700,0,1
+Male,24,Middle class,In a Relationship,Unmarried,Family,5,4.9,Yes,Abnormal,16468,0,0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,5,4.8,Yes,Good,8058,3,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,4.7,Yes,Abnormal,5200,3,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,4.1,Yes,Good,9400,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,3,4.0,No,Good,15770,0,0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.8,Yes,Normal,3500,0,0
+Male,21,Middle class,Single,Unmarried,Bachelor,2,5.0,No,Abnormal,11597,1,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,1,4.5,Yes,Critical,4293,2,1
+Female,24,Middle class,Single,Unmarried,Bachelor,9,4.8,Yes,Normal,17244,0,0
+Male,21,Middle class,Single,Unmarried,Bachelor,2,4.6,Yes,Critical,6000,2,1
+Male,23,Middle class,Single,Unmarried,Bachelor,4,3.3,Yes,Normal,15600,1,0
+Female,22,Middle class,Single,Unmarried,Bachelor,9,3.6,Yes,Normal,16849,1,0
+Female,25,Middle class,Single,Unmarried,Family,9,3.8,Yes,Good,4500,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,4.4,No,Normal,18000,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,10,4.8,Yes,Abnormal,5300,3,1
+Female,23,Middle class,Single,Unmarried,Family,3,3.6,Yes,Good,3400,0,0
+Female,28,Lower Middle class,In a Relationship,Unmarried,Bachelor,6,4.4,No,Abnormal,8121,2,0
+Female,21,Rich class,In a Relationship,Unmarried,Bachelor,5,4.0,Yes,Normal,6000,0,0
+Female,23,Middle class,Complicated,Separated,Family,4,4.6,Yes,Good,11346,2,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.3,Yes,Good,7700,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,4.0,Yes,Normal,7700,1,0
+Female,28,Middle class,In a Relationship,Unmarried,Bachelor,9,3.9,No,Abnormal,16000,0,1
+Female,22,Rich class,In a Relationship,Unmarried,Family,2,3.8,Yes,Normal,6734,1,0
+Female,21,Middle class,Single,Unmarried,Bachelor,9,4.6,Yes,Normal,11232,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,4.0,Yes,Critical,10500,0,1
+Male,24,Lower Middle class,In a Relationship,Unmarried,Bachelor,0,4.6,Yes,Normal,7700,2,0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,4.8,Yes,Normal,9300,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,0,2.9,Yes,Good,7600,3,0
+Male,20,Middle class,In a Relationship,Unmarried,Bachelor,4,4.1,Yes,Normal,16901,2,0
+Female,21,Rich class,Single,Unmarried,Bachelor,4,4.1,Yes,Normal,25500,0,0
+Female,26,Lower Middle class,In a Relationship,Unmarried,Bachelor,6,3.5,Yes,Abnormal,8679,2,0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,5,4.3,Yes,Normal,4500,3,0
+Female,26,Rich class,Single,Married,Family,8,4.2,No,Abnormal,25284,2,0
+Female,23,Middle class,Single,Unmarried,Family,9,4.4,No,Normal,3400,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.9,Yes,Normal,10700,0,0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,4,4.9,Yes,Critical,1875,0,1
+Female,23,Middle class,In a Relationship,Unmarried,Family,5,4.3,No,Normal,7500,2,0
+Female,25,Lower Middle class,Single,Unmarried,Bachelor,7,3.8,No,Critical,4052,3,1
+Male,18,Rich class,Single,Married,Bachelor,4,4.6,No,Good,21773,1,0
+Female,23,Middle class,Single,Unmarried,Family,7,3.6,No,Critical,6800,0,1
+Male,23,Middle class,Single,Unmarried,Bachelor,7,4.7,No,Abnormal,19338,2,1
+Female,21,Rich class,Single,Unmarried,Family,5,4.4,No,Critical,28622,0,1
+Female,26,Lower Middle class,In a Relationship,Unmarried,Family,7,4.9,Yes,Good,3995,3,0
+Female,23,Middle class,Single,Unmarried,Family,6,4.5,No,Critical,7200,0,1
+Female,23,Middle class,Single,Unmarried,Family,8,4.6,Yes,Normal,6000,0,0
+Male,26,Middle class,Single,Unmarried,Family,7,4.8,Yes,Normal,16136,3,0
+Female,20,Rich class,In a Relationship,Married,Family,9,3.1,Yes,Normal,26000,3,0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,4,4.7,Yes,Normal,21191,3,0
+Male,20,Middle class,Single,Unmarried,Family,9,4.8,Yes,Critical,19681,3,1
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,5,4.2,No,Critical,15623,3,1
+Male,22,Middle class,Single,Unmarried,Bachelor,5,4.3,Yes,Good,2000,0,0
+Female,23,Middle class,Single,Unmarried,Family,9,3.5,No,Normal,5200,0,1
+Female,23,Rich class,In a Relationship,Unmarried,Family,3,4.8,Yes,Good,6190,3,0
+Female,23,Middle class,Single,Unmarried,Family,9,4.7,No,Normal,7500,0,0
+Male,27,Middle class,Single,Married,Bachelor,2,3.8,No,Abnormal,12668,1,0
+Female,27,Rich class,In a Relationship,Married,Family,4,4.3,Yes,Abnormal,25480,3,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,5.0,Yes,Abnormal,3396,2,1
+Male,26,Middle class,Single,Unmarried,Family,8,4.8,Yes,Critical,17412,0,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,4.1,No,Critical,909,1,1
+Male,20,Middle class,Single,Unmarried,Family,6,4.4,Yes,Abnormal,11432,1,1
+Female,24,Rich class,Single,Unmarried,Family,6,4.8,Yes,Normal,26000,3,0
+Female,23,Middle class,Single,Unmarried,Family,8,3.2,No,Good,3400,3,0
+Female,25,Rich class,Single,Unmarried,Family,6,4.5,No,Good,4000,0,0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,4,4.7,Yes,Critical,14510,1,1
+Female,25,Lower Middle class,In a Relationship,Unmarried,Bachelor,4,4.6,Yes,Normal,9768,0,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.4,Yes,Good,6803,2,0
+Female,23,Middle class,Single,Unmarried,Family,3,3.8,No,Abnormal,8100,0,1
+Female,20,Middle class,Complicated,Unmarried,Bachelor,4,4.3,Yes,Normal,14741,0,0
+Female,21,Rich class,Single,Unmarried,Bachelor,3,4.0,Yes,Normal,23000,0,0
+Female,23,Middle class,Single,Unmarried,Family,3,4.7,No,Good,7200,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.8,Yes,Critical,11300,0,1
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,3,4.3,Yes,Good,4350,3,0
+Male,21,Middle class,Single,Unmarried,Bachelor,4,4.9,Yes,Normal,10000,0,0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,11,4.5,No,Good,6900,3,0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,4,4.0,No,Good,12219,0,0
+Female,18,Lower Middle class,Single,Unmarried,Family,2,4.7,Yes,Normal,9587,1,0
+Male,21,Middle class,Single,Unmarried,Bachelor,3,4.5,No,Normal,10801,2,0
+Female,23,Middle class,Single,Unmarried,Family,4,3.5,Yes,Normal,6800,0,0
+Female,26,Rich class,In a Relationship,Married,Family,5,3.9,Yes,Normal,11000,3,0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,9,4.9,Yes,Critical,9401,2,1
+Female,23,Middle class,Single,Unmarried,Family,3,4.1,Yes,Abnormal,4900,0,1
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,5,4.0,Yes,Normal,7900,1,0
+Female,23,Middle class,Single,Unmarried,Family,5,3.8,No,Good,8500,0,0
+Female,25,Middle class,In a Relationship,Married,Family,4,4.1,Yes,Normal,12500,0,0
+Female,23,Middle class,Single,Unmarried,Family,6,4.7,Yes,Normal,5600,0,0
+Female,20,Middle class,Single,Unmarried,Family,5,3.8,Yes,Critical,15010,1,1
+Male,21,Rich class,Single,Unmarried,Bachelor,5,4.8,Yes,Good,24000,0,0
+Female,20,Middle class,Single,Unmarried,Family,4,4.9,No,Critical,19000,0,1
+Male,21,Lower Middle class,Single,Unmarried,Family,4,4.7,Yes,Normal,10000,3,0
+Male,23,Lower Middle class,Single,Unmarried,Family,4,3.8,No,Good,5400,0,0
+Male,21,Lower Middle class,Single,Unmarried,Family,5,4.6,No,Abnormal,7000,3,1
+Male,23,Middle class,In a Relationship,Unmarried,Family,6,4.4,Yes,Normal,11080,3,0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.7,Yes,Good,10073,0,0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,2,3.8,Yes,Abnormal,11487,2,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,4.4,Yes,Normal,6800,3,0
+Female,20,Rich class,In a Relationship,Unmarried,Bachelor,5,3.0,No,Normal,25323,3,0
+Male,21,Middle class,Single,Married,Bachelor,7,4.4,Yes,Normal,16095,1,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.5,Yes,Good,12300,0,0
+Female,24,Middle class,In a Relationship,Unmarried,Family,9,4.7,Yes,Normal,5800,1,0
+Male,19,Rich class,Single,Unmarried,Family,2,4.8,Yes,Normal,25000,3,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,4.0,Yes,Good,4900,0,0
+Male,27,Middle class,Single,Married,Bachelor,2,3.8,Yes,Abnormal,15091,1,0
+Male,25,Middle class,Single,Unmarried,Bachelor,6,4.2,Yes,Critical,8400,0,1
+Female,20,Rich class,In a Relationship,Married,Bachelor,2,3.4,Yes,Abnormal,25000,3,0
+Female,19,Middle class,Complicated,Unmarried,Family,3,4.3,No,Good,13000,1,0
+Female,22,Middle class,Single,Unmarried,Bachelor,8,4.6,Yes,Normal,16357,2,0
+Male,23,Middle class,Single,Unmarried,Family,10,3.3,No,Good,9500,3,0
+Female,23,Middle class,Single,Unmarried,Family,4,3.4,No,Good,7500,0,0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,3,3.6,Yes,Abnormal,11307,0,0
+Female,22,Rich class,Single,Married,Bachelor,4,4.4,Yes,Critical,26893,1,1
+Male,23,Middle class,Single,Unmarried,Bachelor,10,4.9,Yes,Good,17666,2,0
+Female,23,Lower Middle class,Single,Separated,Bachelor,6,5.0,No,Good,645,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,4.0,Yes,Normal,8900,3,0
+Male,25,Middle class,Single,Married,Bachelor,3,3.8,No,Normal,12641,2,0
+Female,21,Rich class,Single,Unmarried,Bachelor,5,5.0,No,Abnormal,26589,3,0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,5,4.7,No,Critical,13453,3,1
+Male,23,Middle class,Single,Unmarried,Bachelor,7,2.9,Yes,Good,15000,1,0
+Female,23,Middle class,In a Relationship,Unmarried,Family,7,4.4,No,Critical,7500,3,1
+Male,23,Middle class,Single,Unmarried,Bachelor,4,4.6,Yes,Abnormal,19751,2,1
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,3,4.4,Yes,Critical,3845,0,1
+Male,25,Middle class,Single,Separated,Bachelor,9,4.1,No,Normal,19698,0,0
+Male,22,Rich class,Single,Unmarried,Family,6,4.3,Yes,Normal,5600,0,0
+Male,26,Middle class,Single,Unmarried,Bachelor,5,4.5,No,Normal,16000,1,0
+Female,23,Middle class,Single,Unmarried,Family,4,3.8,No,Normal,4700,0,0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,5.0,Yes,Abnormal,10064,1,1
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,8,4.9,No,Good,103,1,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,6,3.8,Yes,Abnormal,15925,3,0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,4,4.3,Yes,Abnormal,14476,3,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,4.2,Yes,Normal,16324,1,0
+Female,23,Middle class,Single,Unmarried,Family,7,3.8,No,Good,8200,0,0
+Male,23,Lower Middle class,Complicated,Unmarried,Family,5,3.7,Yes,Good,16000,1,0
+Male,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,3,3.9,No,Abnormal,4501,1,0
+Male,22,Rich class,Single,Married,Family,6,4.4,Yes,Critical,23018,0,1
+Female,23,Middle class,In a Relationship,Married,Family,2,4.6,Yes,Good,4000,3,0
+Female,23,Middle class,Single,Unmarried,Family,3,3.5,Yes,Abnormal,8900,0,1
+Female,24,Lower Middle class,Single,Unmarried,Family,5,4.3,Yes,Normal,7600,2,0
+Female,25,Rich class,In a Relationship,Separated,Bachelor,6,4.8,Yes,Good,23027,3,0
+Female,23,Middle class,Single,Unmarried,Family,5,4.3,No,Normal,8700,0,0
+Female,24,Lower Middle class,Single,Married,Bachelor,7,3.8,Yes,Abnormal,3155,0,0
+Female,22,Lower Middle class,Single,Unmarried,Bachelor,4,3.8,Yes,Normal,8500,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,12,4.5,Yes,Abnormal,15223,0,1
+Female,23,Middle class,Single,Unmarried,Family,8,4.9,Yes,Normal,6400,0,0
+Female,23,Middle class,Single,Unmarried,Family,3,4.6,No,Normal,3400,0,0
+Female,23,Middle class,Single,Unmarried,Family,2,4.7,Yes,Good,8200,0,0
+Female,22,Lower Middle class,Complicated,Unmarried,Family,6,4.5,No,Abnormal,10000,3,0
+Male,23,Middle class,Single,Unmarried,Family,8,4.1,No,Abnormal,15450,0,1
+Male,26,Rich class,Single,Unmarried,Bachelor,11,4.2,No,Good,28146,3,0
+Male,20,Lower Middle class,Single,Married,Bachelor,2,3.3,Yes,Normal,390,2,0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,8,4.5,Yes,Good,9878,3,0
+Male,25,Middle class,Single,Unmarried,Bachelor,4,4.2,Yes,Good,9400,3,0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.8,Yes,Normal,11163,0,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,4.6,Yes,Abnormal,1149,2,1
+Male,23,Middle class,Single,Unmarried,Bachelor,3,3.9,Yes,Normal,7500,3,0
+Male,21,Middle class,Single,Unmarried,Family,4,4.0,No,Abnormal,17860,1,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.9,Yes,Normal,13300,0,0
+Male,24,Middle class,Single,Unmarried,Bachelor,4,4.6,Yes,Normal,10792,1,0
+Female,23,Middle class,Single,Unmarried,Family,9,3.5,No,Good,5700,0,0
+Male,23,Middle class,Single,Unmarried,Family,6,4.0,No,Normal,17000,0,1
+Female,18,Lower Middle class,In a Relationship,Unmarried,Family,2,4.7,Yes,Normal,7800,1,0
+Male,21,Middle class,Single,Unmarried,Bachelor,4,4.9,Yes,Good,12000,0,0
+Female,25,Middle class,In a Relationship,Married,Family,11,4.6,Yes,Good,6600,0,0
+Female,23,Middle class,Single,Unmarried,Bachelor,7,3.6,No,Normal,16211,3,1
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,6,4.6,Yes,Normal,4000,3,0
+Female,27,Middle class,In a Relationship,Unmarried,Bachelor,6,4.4,Yes,Normal,15007,0,0
+Male,28,Middle class,Complicated,Unmarried,Family,2,4.9,Yes,Abnormal,16396,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,3.9,No,Good,622,2,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.2,Yes,Normal,5969,2,0
+Female,22,Rich class,In a Relationship,Unmarried,Family,10,3.5,Yes,Normal,6241,1,0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Family,4,4.6,No,Critical,1356,1,1
+Female,22,Middle class,In a Relationship,Unmarried,Family,6,5.0,Yes,Good,8000,0,0
+Female,25,Middle class,In a Relationship,Married,Family,4,4.2,Yes,Abnormal,6000,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Family,3,4.9,No,Good,18488,0,0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,5.0,No,Critical,1974,1,1
+Male,21,Middle class,Single,Unmarried,Bachelor,5,4.9,Yes,Abnormal,17363,2,1
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,5.0,Yes,Normal,113,2,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,4.4,Yes,Normal,6700,0,0
+Female,24,Middle class,In a Relationship,Married,Family,6,4.0,Yes,Critical,12711,3,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,4.6,Yes,Normal,11400,0,0
+Male,26,Middle class,Single,Unmarried,Family,6,3.8,Yes,Good,12000,1,0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,4.7,Yes,Normal,8600,1,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,0,3.0,Yes,Critical,7900,3,1
+Female,19,Middle class,Single,Unmarried,Family,1,3.5,Yes,Critical,16642,3,1
+Male,23,Middle class,Single,Unmarried,Bachelor,10,3.9,Yes,Normal,5600,3,0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,8,4.7,Yes,Good,8000,3,0
+Female,23,Middle class,Single,Unmarried,Family,9,3.8,No,Normal,6300,0,1
+Female,21,Middle class,Single,Unmarried,Bachelor,2,5.0,Yes,Abnormal,10212,3,1
+Female,25,Middle class,In a Relationship,Married,Family,3,4.3,Yes,Good,4200,0,0
+Male,21,Lower Middle class,Single,Married,Bachelor,2,4.9,Yes,Critical,3856,1,1
+Male,22,Middle class,Complicated,Unmarried,Bachelor,4,4.3,Yes,Normal,10621,0,0
+Female,25,Middle class,Single,Unmarried,Family,11,3.6,Yes,Normal,7805,0,0
+Female,25,Middle class,In a Relationship,Married,Family,7,4.7,Yes,Abnormal,10684,0,0
+Male,22,Middle class,Single,Married,Bachelor,5,4.4,Yes,Abnormal,19656,3,0
+Female,25,Middle class,In a Relationship,Married,Family,4,4.1,Yes,Normal,3460,0,0
+Female,25,Middle class,In a Relationship,Married,Family,9,4.3,Yes,Good,3460,0,0
+Male,21,Lower Middle class,Complicated,Separated,Bachelor,2,4.8,No,Normal,10000,0,0
+Male,20,Middle class,Single,Unmarried,Family,5,4.3,Yes,Normal,14351,2,0
+Female,22,Lower Middle class,Single,Unmarried,Family,4,4.3,Yes,Critical,7000,2,1
+Female,21,Middle class,Single,Unmarried,Bachelor,4,4.0,Yes,Normal,6000,0,0
+Male,20,Middle class,Single,Unmarried,Family,3,4.7,No,Critical,12000,0,1
+Female,25,Middle class,Single,Unmarried,Family,2,4.1,Yes,Abnormal,7200,0,1
+Female,23,Middle class,Single,Unmarried,Family,7,3.3,No,Good,7400,0,0
+Female,21,Middle class,Single,Unmarried,Family,5,4.6,Yes,Normal,4000,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,4.2,Yes,Good,6800,1,0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.6,Yes,Normal,12342,0,0
+Male,18,Rich class,Single,Unmarried,Family,2,4.1,Yes,Normal,24000,0,0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,6,4.1,Yes,Abnormal,18528,0,0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,9,4.7,Yes,Normal,15415,0,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,6,4.3,Yes,Good,7557,3,0
+Male,21,Middle class,Single,Unmarried,Family,1,4.8,Yes,Good,17620,0,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.9,Yes,Good,11000,0,0
+Female,26,Rich class,Single,Unmarried,Family,5,4.7,No,Critical,22685,3,1
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.6,Yes,Abnormal,3800,0,1
+Female,24,Middle class,In a Relationship,Married,Family,5,3.8,No,Normal,19261,1,0
+Female,25,Middle class,In a Relationship,Married,Family,9,4.1,Yes,Normal,9500,0,0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,4.3,Yes,Normal,7100,1,0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,4.4,Yes,Normal,2950,0,0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,5,4.1,No,Good,10917,2,0
+Female,23,Rich class,In a Relationship,Unmarried,Family,5,4.4,No,Normal,6000,0,0
