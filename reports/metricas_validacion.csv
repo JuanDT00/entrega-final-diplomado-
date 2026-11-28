@@ -1,0 +1,11 @@
+escenario,modelo,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,pr_auc
+con_HC,Línea base,0.731,0.5,0.0,0.0,0.0,0.5,0.269
+con_HC,Regresión logística,0.966,0.962,0.92,0.956,0.937,0.992,0.982
+con_HC,SVC,0.978,0.972,0.956,0.961,0.958,0.997,0.992
+con_HC,Random Forest,0.979,0.966,0.983,0.939,0.96,0.998,0.995
+con_HC,XGBoost,0.991,0.987,0.989,0.978,0.983,0.999,0.997
+sin_HC,Línea base,0.731,0.5,0.0,0.0,0.0,0.5,0.269
+sin_HC,Regresión logística,0.604,0.638,0.375,0.711,0.491,0.692,0.42
+sin_HC,SVC,0.643,0.658,0.404,0.689,0.509,0.709,0.45
+sin_HC,Random Forest,0.657,0.669,0.417,0.694,0.521,0.727,0.483
+sin_HC,XGBoost,0.655,0.662,0.414,0.678,0.514,0.716,0.466
