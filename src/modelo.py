@@ -99,6 +99,24 @@ def evaluar_clasificador(modelo, X, y, nombre='modelo'):
     return metricas
 
 
+def predecir_riesgo(modelo, X, umbral=0.5):
+    """Devuelve la probabilidad de depresión y la clase predicha para cada fila de X.
+
+    ``X`` debe tener las mismas columnas con las que se entrenó el modelo
+    (ya transformadas: ``Socioeconomic_risk`` y ``CGPA`` en escala 0-5).
+    """
+    columnas = list(modelo.feature_names_in_)
+    faltantes = set(columnas) - set(X.columns)
+    if faltantes:
+        raise ValueError(f'Faltan columnas para predecir: {faltantes}')
+
+    probabilidad = modelo.predict_proba(X[columnas])[:, 1]
+    return pd.DataFrame({
+        'probabilidad_depresion': probabilidad.round(3),
+        'prediccion': ['Sí' if p >= umbral else 'No' for p in probabilidad],
+    }, index=X.index)
+
+
 def tabla_metricas(resultados):
     """Convierte una lista de dicts de ``evaluar_clasificador`` en DataFrame."""
     return pd.DataFrame(resultados).set_index('modelo').round(3)

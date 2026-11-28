@@ -1,0 +1,4 @@
+modelo,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,pr_auc
+Línea base,0.73,0.5,0.0,0.0,0.0,0.5,0.27
+Con Health_condition,0.988,0.983,0.983,0.972,0.978,0.997,0.995
+Sin Health_condition,0.657,0.664,0.417,0.68,0.517,0.732,0.475
