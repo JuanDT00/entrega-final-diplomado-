@@ -88,7 +88,7 @@ streamlit run app/streamlit_app.py
 
 A continuación se muestra una imagen de referencia del formulario creado a travéz de la aplicación.
 
-![Aplicación de tamizaje con Streamlit](reports\figures\10_app.png)
+![Aplicación de tamizaje con Streamlit](/reports/figures/10_app.png)
 
 ## Gráficas interactivas
 
