@@ -28,24 +28,27 @@ La depresión en estudiantes universitarios afecta su rendimiento académico, su
 ## Estructura del repositorio
 
 ```
-├── README.md
-├── requirements.txt          librerías y versiones
+├── app/
+│   └── streamlit_app.py      app con formulario para estimar el riesgo
 ├── datalake/
 │   ├── raw/                  datos originales (no se editan)
 │   └── processed/            train.csv, val.csv, test.csv
-├── src/
-│   ├── datos.py              cargar, transformar y dividir los datos
-│   └── modelo.py             preprocesador, pipeline y métricas
+├── models/                   modelo final (.joblib)
 ├── notebooks/
 │   ├── 01_eda.ipynb          pregunta, hipótesis y análisis exploratorio
 │   ├── 02_preparation.ipynb  transformaciones y división de los datos
 │   ├── 03_training.ipynb     línea base, modelos e hiperparámetros
 │   └── 04_evaluation.ipynb   evaluación en prueba y predicción de ejemplo
-├── models/                   modelo final (.joblib)
-└── reports/
-    ├── figures/              figuras generadas por los notebooks
-    ├── eda-report.html       reporte automático (ydata-profiling)
-    └── articulo.pdf          artículo final
+├── reports/
+│   ├── figures/              figuras generadas por los notebooks
+│   ├── interactivas/         gráficas interactivas (Plotly) en HTML
+│   ├── eda-report.html       reporte automático (ydata-profiling)
+│   └── articulo.pdf          artículo final
+├── src/
+│   ├── datos.py              cargar, transformar y dividir los datos
+│   └── modelo.py             preprocesador, pipeline y métricas
+├── README.md
+└── requirements.txt          librerías y versiones
 ```
 
 ## Cómo ejecutarlo
@@ -70,3 +73,29 @@ Requiere Python 3.12.
 4. Ejecutar los notebooks **en orden** (01 → 04), desde la carpeta `notebooks/` y con el kernel del entorno `.venv`. Cada notebook usa los archivos que genera el anterior.
 
 Todos los procesos aleatorios usan una semilla fija (`SEMILLA = 42` en `src/datos.py`), así que los resultados son reproducibles.
+
+## App de Streamlit
+
+Formulario para ingresar los datos de un estudiante y obtener la probabilidad estimada de depresión con el modelo final. Permite ajustar el umbral de decisión desde la barra lateral. Requiere haber ejecutado antes los notebooks, porque usa `models/modelo_final.joblib`.
+
+Desde la raíz del repositorio, con el entorno activado:
+
+```
+streamlit run app/streamlit_app.py
+```
+
+> La app es un ejercicio académico de tamizaje y **no reemplaza un diagnóstico clínico**.
+
+A continuación se muestra una imagen de referencia del formulario creado a travéz de la aplicación.
+
+![Aplicación de tamizaje con Streamlit](reports\figures\10_app.png)
+
+## Gráficas interactivas
+
+Se generan al ejecutar los notebooks y quedan en `reports/interactivas/`. GitHub no muestra las gráficas de Plotly dentro de los notebooks, así que hay que descargar los archivos HTML y abrirlos en el navegador:
+
+| Archivo | Notebook | Qué muestra |
+|---|---|---|
+| `tasa_depresion_selector.html` | 01 | Tasa de depresión por categoría, con un menú para elegir la variable |
+| `categorias_paralelas.html` | 01 | Combinaciones de situación sentimental, círculo de amigos y nivel socioeconómico frente a la depresión |
+| `umbral_decision.html` | 04 | Deslizador del umbral de decisión: cómo cambian la matriz de confusión, la precisión, el recall y el F1 del modelo final |
