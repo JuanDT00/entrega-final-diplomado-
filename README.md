@@ -1,6 +1,6 @@
 # Predicción de depresión en estudiantes universitarios
 
-Trabajo final del Diplomado de Análisis de Datos y Machine Learning en Python (Ruta Fundamentos), Facultad de Ciencias Exactas y Naturales, Universidad de Antioquia.
+Trabajo final del Diplomado de Machine Learning en Python (Ruta Fundamentos), Facultad de Ciencias Exactas y Naturales, Universidad de Antioquia.
 
 **Autor: Juan David Tapia**
 
@@ -43,6 +43,7 @@ La depresión en estudiantes universitarios afecta su rendimiento académico, su
 │   ├── figures/              figuras generadas por los notebooks
 │   ├── interactivas/         gráficas interactivas (Plotly) en HTML
 │   ├── eda-report.html       reporte automático (ydata-profiling)
+│   ├── articulo_fuente.html  fuente del artículo (se imprime a PDF)
 │   └── articulo.pdf          artículo final
 ├── src/
 │   ├── datos.py              cargar, transformar y dividir los datos
